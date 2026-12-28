@@ -1,20 +1,13 @@
-METAMORFOSE — atualização experimental com OCR para PDFs digitalizados.
+METAMORFOSE — correção da importação PDF/OCR
 
-PUBLICAÇÃO
-Envie os cinco arquivos para a raiz do repositório GitHub, substituindo os arquivos de mesmo nome. Mantenha GitHub Pages em main / (root).
+Atualização desta versão:
+- Corrige a disposição e a área de toque da confirmação no celular.
+- Exibe a conferência em blocos semana/dia mais legíveis.
+- Faz OCR das duas colunas separadamente para reduzir mistura de tabelas.
+- Ajusta a leitura das linhas de exercícios e séries.
+- Atualiza o cache offline para buscar a versão nova.
 
-IMPORTAÇÃO
-A aba Importar PDF aceita vários arquivos. O app tenta ler texto selecionável com PDF.js e, quando uma página não tem camada de texto, renderiza a página e usa OCR (Tesseract.js, português e inglês). O conteúdo é convertido em protocolos editáveis; o PDF não fica armazenado no app.
+ATENÇÃO: OCR de tabelas digitalizadas pode cometer erros. Não importe um protocolo se nomes, séries ou técnicas não estiverem corretos na prévia. Nenhum protocolo com zero exercícios pode ser salvo.
 
-LIMITAÇÕES IMPORTANTES
-- Esta é uma versão experimental. OCR pode confundir letras, nomes e números, especialmente em tabelas, fundos escuros ou técnicas manuscritas/pequenas.
-- A prévia deve ser comparada com o PDF original, página por página, antes de marcar a confirmação. Exercícios ou séries não reconhecidos podem precisar ser adicionados/editados manualmente depois.
-- A importação por OCR exige internet na primeira utilização para carregar PDF.js, Tesseract.js e os dados de idioma. Mantenha a tela aberta durante o processamento; PDFs longos podem demorar e consumir memória/bateria.
-- Não importe muitos PDFs de uma só vez no primeiro teste. Comece com um documento e confira semanas, dias, ordem, nomes, séries e técnicas.
-- Se a leitura estiver incompleta, não confirme a importação.
-
-DADOS E BACKUP
-Os dados ficam localmente no IndexedDB deste aparelho/navegador. Limpar os dados do site pode apagá-los. Faça Backup > Exportar backup regularmente e guarde o arquivo em local seguro.
-
-ATUALIZAÇÃO
-Substitua os cinco arquivos na raiz do GitHub e aguarde o Pages publicar. O service worker foi atualizado para metamorfose-v3 para forçar a troca do cache. Se a versão antiga aparecer, feche o app completamente e abra novamente; se necessário, atualize a página.
+Para atualizar: envie index.html e sw.js para a raiz do repositório GitHub, substituindo os anteriores. Não é necessário substituir manifest.webmanifest nem icon.svg.
+Faça backup dos dados do aplicativo antes de atualizar.
