@@ -1,13 +1,5 @@
-METAMORFOSE — correção da importação PDF/OCR
+METAMORFOSE — atualização de importação editável
 
-Atualização desta versão:
-- Corrige a disposição e a área de toque da confirmação no celular.
-- Exibe a conferência em blocos semana/dia mais legíveis.
-- Faz OCR das duas colunas separadamente para reduzir mistura de tabelas.
-- Ajusta a leitura das linhas de exercícios e séries.
-- Atualiza o cache offline para buscar a versão nova.
+Substitua index.html e sw.js na raiz do repositório GitHub. Não remova manifest.webmanifest nem icon.svg. Faça backup dos dados no aplicativo antes da atualização.
 
-ATENÇÃO: OCR de tabelas digitalizadas pode cometer erros. Não importe um protocolo se nomes, séries ou técnicas não estiverem corretos na prévia. Nenhum protocolo com zero exercícios pode ser salvo.
-
-Para atualizar: envie index.html e sw.js para a raiz do repositório GitHub, substituindo os anteriores. Não é necessário substituir manifest.webmanifest nem icon.svg.
-Faça backup dos dados do aplicativo antes de atualizar.
+A importação agora permite editar semanas, dias, nomes, séries, repetições e técnicas/observações; adicionar ou excluir itens; e salvar protocolos incompletos como rascunhos. A extração automática continua exigindo conferência com o PDF original.
