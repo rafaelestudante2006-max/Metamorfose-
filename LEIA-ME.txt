@@ -1,18 +1,20 @@
-METAMORFOSE — atualização com importação de protocolos em PDF.
+METAMORFOSE — atualização experimental com OCR para PDFs digitalizados.
 
 PUBLICAÇÃO
-Envie os cinco arquivos deste pacote para a raiz do repositório GitHub, substituindo os arquivos de mesmo nome. Mantenha GitHub Pages em main / (root).
+Envie os cinco arquivos para a raiz do repositório GitHub, substituindo os arquivos de mesmo nome. Mantenha GitHub Pages em main / (root).
 
-NOVA FUNÇÃO: IMPORTAR PDF
-Na aba “Importar PDF”, selecione um ou vários PDFs. O leitor converte texto selecionável em protocolos nativos, com semanas, dias e exercícios editáveis. O PDF original não é armazenado no aplicativo. A tela de prévia exige confirmação antes de salvar.
+IMPORTAÇÃO
+A aba Importar PDF aceita vários arquivos. O app tenta ler texto selecionável com PDF.js e, quando uma página não tem camada de texto, renderiza a página e usa OCR (Tesseract.js, português e inglês). O conteúdo é convertido em protocolos editáveis; o PDF não fica armazenado no app.
 
 LIMITAÇÕES IMPORTANTES
-- Esta versão inicial do importador foi adaptada ao formato de tabelas do PDF de exemplo e precisa ser validada com cada documento.
-- PDFs digitalizados como imagens (sem texto selecionável) não são importados nesta versão; será necessário OCR.
-- O leitor PDF.js é carregado de uma CDN na primeira utilização da importação; portanto, é necessária conexão com a internet para importar. O restante do aplicativo continua funcionando offline depois de carregado.
-- Revise cuidadosamente nomes, séries e técnicas na prévia. Não confirme se algo estiver faltando ou agrupado incorretamente. A importação em lote é experimental e não promete precisão perfeita.
+- Esta é uma versão experimental. OCR pode confundir letras, nomes e números, especialmente em tabelas, fundos escuros ou técnicas manuscritas/pequenas.
+- A prévia deve ser comparada com o PDF original, página por página, antes de marcar a confirmação. Exercícios ou séries não reconhecidos podem precisar ser adicionados/editados manualmente depois.
+- A importação por OCR exige internet na primeira utilização para carregar PDF.js, Tesseract.js e os dados de idioma. Mantenha a tela aberta durante o processamento; PDFs longos podem demorar e consumir memória/bateria.
+- Não importe muitos PDFs de uma só vez no primeiro teste. Comece com um documento e confira semanas, dias, ordem, nomes, séries e técnicas.
+- Se a leitura estiver incompleta, não confirme a importação.
 
 DADOS E BACKUP
-Os dados ficam localmente no IndexedDB deste aparelho/navegador. Limpar dados do site pode apagá-los. Faça Backup > Exportar backup regularmente e guarde o arquivo em local seguro.
+Os dados ficam localmente no IndexedDB deste aparelho/navegador. Limpar os dados do site pode apagá-los. Faça Backup > Exportar backup regularmente e guarde o arquivo em local seguro.
 
-Para atualizar, substitua os arquivos na raiz do GitHub e aguarde o Pages publicar a nova versão. Se o aplicativo instalado continuar mostrando a versão antiga, feche-o completamente e abra novamente; se necessário, atualize a página duas vezes.
+ATUALIZAÇÃO
+Substitua os cinco arquivos na raiz do GitHub e aguarde o Pages publicar. O service worker foi atualizado para metamorfose-v3 para forçar a troca do cache. Se a versão antiga aparecer, feche o app completamente e abra novamente; se necessário, atualize a página.
