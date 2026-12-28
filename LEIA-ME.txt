@@ -1,9 +1,18 @@
-METAMORFOSE — primeira versão funcional para testes.
+METAMORFOSE — atualização com importação de protocolos em PDF.
 
-Arquivos: index.html (aplicativo), manifest.webmanifest (instalação PWA), sw.js (cache offline), icon.svg (ícone provisório).
+PUBLICAÇÃO
+Envie os cinco arquivos deste pacote para a raiz do repositório GitHub, substituindo os arquivos de mesmo nome. Mantenha GitHub Pages em main / (root).
 
-Publique todos os arquivos na raiz do repositório GitHub e habilite GitHub Pages em Settings > Pages > Deploy from a branch > main > /(root).
+NOVA FUNÇÃO: IMPORTAR PDF
+Na aba “Importar PDF”, selecione um ou vários PDFs. O leitor converte texto selecionável em protocolos nativos, com semanas, dias e exercícios editáveis. O PDF original não é armazenado no aplicativo. A tela de prévia exige confirmação antes de salvar.
 
-Dados são guardados localmente em IndexedDB neste navegador/aparelho. Faça backups regularmente em Backup > Exportar backup. Limpar dados do site pode apagar os dados locais.
+LIMITAÇÕES IMPORTANTES
+- Esta versão inicial do importador foi adaptada ao formato de tabelas do PDF de exemplo e precisa ser validada com cada documento.
+- PDFs digitalizados como imagens (sem texto selecionável) não são importados nesta versão; será necessário OCR.
+- O leitor PDF.js é carregado de uma CDN na primeira utilização da importação; portanto, é necessária conexão com a internet para importar. O restante do aplicativo continua funcionando offline depois de carregado.
+- Revise cuidadosamente nomes, séries e técnicas na prévia. Não confirme se algo estiver faltando ou agrupado incorretamente. A importação em lote é experimental e não promete precisão perfeita.
 
-Esta versão inicial oferece cadastro de protocolos, semanas, até seis dias por semana, exercícios marcáveis, reset de progresso, registros de carga, histórico, calendário por mês com dias registrados e backup/restauração. O calendário ainda não é uma grade mensal visual; será aprimorado em próxima etapa.
+DADOS E BACKUP
+Os dados ficam localmente no IndexedDB deste aparelho/navegador. Limpar dados do site pode apagá-los. Faça Backup > Exportar backup regularmente e guarde o arquivo em local seguro.
+
+Para atualizar, substitua os arquivos na raiz do GitHub e aguarde o Pages publicar a nova versão. Se o aplicativo instalado continuar mostrando a versão antiga, feche-o completamente e abra novamente; se necessário, atualize a página duas vezes.
