@@ -1,0 +1,9 @@
+METAMORFOSE — primeira versão funcional para testes.
+
+Arquivos: index.html (aplicativo), manifest.webmanifest (instalação PWA), sw.js (cache offline), icon.svg (ícone provisório).
+
+Publique todos os arquivos na raiz do repositório GitHub e habilite GitHub Pages em Settings > Pages > Deploy from a branch > main > /(root).
+
+Dados são guardados localmente em IndexedDB neste navegador/aparelho. Faça backups regularmente em Backup > Exportar backup. Limpar dados do site pode apagar os dados locais.
+
+Esta versão inicial oferece cadastro de protocolos, semanas, até seis dias por semana, exercícios marcáveis, reset de progresso, registros de carga, histórico, calendário por mês com dias registrados e backup/restauração. O calendário ainda não é uma grade mensal visual; será aprimorado em próxima etapa.
