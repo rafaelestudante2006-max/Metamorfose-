@@ -1,20 +1,13 @@
-METAMORFOSE — atualização do cadastro de exercícios
+METAMORFOSE — atualização de adição automática dos dias
 
-Esta atualização faz somente as alterações solicitadas na área dos exercícios:
-- Remove os campos separados de séries, repetições e observações.
-- Mantém somente o registro de carga.
-- Permite escrever todas as informações do exercício em um único campo de texto grande, com várias linhas.
-- Apresenta o nome completo do exercício na tela do treino.
-- Na importação, reúne no nome do exercício os dados que o leitor ainda fornecer em campos separados, para não perder informações.
-- Em protocolos antigos, transfere os dados separados para o nome do exercício uma única vez, preservando as informações já cadastradas.
-- O registro de carga passa a solicitar somente a carga.
+Esta atualização faz somente uma mudança: ao clicar em “+ Dia de treino”, o aplicativo cria automaticamente Dia 1, Dia 2, até Dia 6, sem solicitar que o nome seja digitado. A opção de renomear os dias permanece disponível.
 
-Não altera as demais áreas e funções do aplicativo.
+Nenhuma outra funcionalidade, tela ou dado do aplicativo foi alterado.
 
 INSTALAÇÃO
-1. Faça backup dos dados no aplicativo antes de atualizar.
+1. Faça um backup dos dados do aplicativo antes de atualizar.
 2. No repositório GitHub, substitua somente index.html e sw.js pelos arquivos deste pacote.
 3. Não apague manifest.webmanifest, icon.svg ou outros arquivos existentes.
 4. Abra o aplicativo no Chrome e atualize a página. Se necessário, feche e abra novamente o app.
 
-Os dados continuam armazenados localmente no aparelho. O backup continua sendo importante.
+Os dados continuam armazenados localmente no aparelho.
